@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,OK,OK,PASS,Tests sheet row 2; evidence/test-results.png
+T02,Missing or empty input,REJECT: missing field,REJECT: missing field,PASS,Tests sheet row 3; evidence/test-results.png
+T03,Constraint violation,REJECT: unknown sensor,REJECT: unknown sensor,PASS,Tests sheet row 4; evidence/test-results.png
